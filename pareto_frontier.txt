@@ -1,0 +1,4 @@
+PARETO FRONTIER
+
+{'Hf': 23, 'Fe': 16, 'Co': 59} Score:81.91
+{'C': 21, 'Co': 68, 'Ni': 10} Score:44.9

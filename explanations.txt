@@ -1,0 +1,90 @@
+Candidate: {'B': 38, 'Fe': 5, 'P': 25, 'Si': 31}
+Hull:25.33 Magnetic:4.0 Score:34.3
+
+Candidate: {'Mo': 87, 'Cr': 12}
+Hull:32.95 Magnetic:0 Score:26.03
+
+Candidate: {'Al': 27, 'Mn': 33, 'C': 9, 'W': 29}
+Hull:41.18 Magnetic:13.200000000000001 Score:24.58
+
+Candidate: {'Zr': 47, 'P': 23, 'C': 28}
+Hull:12.33 Magnetic:0 Score:44.42
+
+Candidate: {'Co': 22, 'Mn': 32, 'Ti': 44}
+Hull:8.33 Magnetic:34.8 Score:63.69
+
+Candidate: {'Mn': 31, 'Ni': 20, 'Al': 26, 'P': 21}
+Hull:17.88 Magnetic:24.4 Score:50.6
+
+Candidate: {'Ti': 11, 'C': 41, 'P': 47}
+Hull:27.4 Magnetic:0 Score:31.13
+
+Candidate: {'Si': 36, 'Zr': 9, 'Mo': 53}
+Hull:48.23 Magnetic:0 Score:11.79
+
+Candidate: {'V': 6, 'N': 24, 'B': 34, 'W': 34}
+Hull:2.65 Magnetic:0 Score:53.02
+
+Candidate: {'Mo': 24, 'Al': 39, 'B': 35}
+Hull:3.82 Magnetic:0 Score:52.44
+
+Candidate: {'Ti': 38, 'Cr': 37, 'W': 24}
+Hull:48.8 Magnetic:0 Score:11.69
+
+Candidate: {'Ti': 23, 'Hf': 76}
+Hull:15.14 Magnetic:0 Score:41.39
+
+Candidate: {'Fe': 39, 'P': 21, 'Zr': 38}
+Hull:19.16 Magnetic:31.200000000000003 Score:52.21
+
+Candidate: {'Mo': 44, 'B': 56}
+Hull:38.32 Magnetic:0 Score:20.79
+
+Candidate: {'Zr': 59, 'B': 40}
+Hull:3.61 Magnetic:0 Score:51.95
+
+Candidate: {'Hf': 9, 'B': 53, 'Ni': 37}
+Hull:30.82 Magnetic:22.2 Score:37.3
+
+Candidate: {'W': 29, 'Ti': 10, 'Mn': 60}
+Hull:12.25 Magnetic:24.0 Score:54.97
+
+Candidate: {'Mn': 35, 'P': 64}
+Hull:52.9 Magnetic:14.0 Score:17.18
+
+Candidate: {'Zr': 7, 'V': 34, 'Ni': 23, 'Hf': 34}
+Hull:44.24 Magnetic:13.799999999999999 Score:21.9
+
+Candidate: {'Al': 63, 'Ni': 36}
+Hull:55.61 Magnetic:21.599999999999998 Score:20.44
+
+Candidate: {'Mo': 24, 'C': 36, 'W': 39}
+Hull:25.66 Magnetic:0 Score:32.08
+
+Candidate: {'V': 9, 'Zr': 24, 'Al': 18, 'Cr': 48}
+Hull:48.39 Magnetic:0 Score:12.33
+
+Candidate: {'Fe': 60, 'Ti': 39}
+Hull:44.22 Magnetic:48.0 Score:37.48
+
+Candidate: {'C': 55, 'Si': 45}
+Hull:37.48 Magnetic:0 Score:21.84
+
+Candidate: {'Si': 41, 'Al': 58}
+Hull:51.72 Magnetic:0 Score:10.8
+
+Candidate: {'P': 18, 'Mn': 23, 'V': 12, 'N': 45}
+Hull:35.89 Magnetic:9.200000000000001 Score:27.83
+
+Candidate: {'Mn': 37, 'Si': 41, 'Cr': 20}
+Hull:28.1 Magnetic:14.8 Score:36.95
+
+Candidate: {'Ti': 51, 'Cr': 48}
+Hull:55.12 Magnetic:0 Score:10.65
+
+Candidate: {'Mo': 36, 'P': 63}
+Hull:41.01 Magnetic:0 Score:18.49
+
+Candidate: {'C': 87, 'Ti': 12}
+Hull:41.95 Magnetic:0 Score:17.43
+

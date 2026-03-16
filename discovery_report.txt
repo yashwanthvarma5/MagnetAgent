@@ -1,0 +1,12 @@
+TOP DISCOVERIES
+
+{'Hf': 23, 'Fe': 16, 'Co': 59} Score:81.91 Hull:6.01
+{'C': 33, 'Co': 66} Score:77.18 Hull:9.07
+{'W': 14, 'Co': 42, 'Mo': 42} Score:72.2 Hull:2.7
+{'Hf': 37, 'Fe': 62} Score:70.16 Hull:8.01
+{'Fe': 27, 'Zr': 7, 'Ni': 19, 'Ti': 35, 'N': 9} Score:68.58 Hull:1.94
+{'Mn': 56, 'Ni': 43} Score:67.19 Hull:10.89
+{'Cr': 13, 'Si': 27, 'Zr': 31, 'Fe': 15, 'Co': 12} Score:64.04 Hull:2.59
+{'Co': 22, 'Mn': 32, 'Ti': 44} Score:63.69 Hull:8.33
+{'N': 36, 'Zr': 8, 'Hf': 28, 'Co': 26} Score:62.66 Hull:5.0
+{'Ni': 8, 'Mn': 32, 'Mo': 17, 'Ti': 41} Score:60.13 Hull:3.29
